@@ -30,6 +30,7 @@ test case 1 和 2 都应可通过区块链浏览器查询到.
 
 _插图_
 
+
 3）在控制台A/B和区块浏览器分别查询该交易，已验证其同群组节点同步性：
 
 [group:1]>getTransactionByHash  0x0a1ef3f5ca2d0a2e2d4ceea0056b2c0d27c293b2f7c3a3c433b8f544045ee43e
