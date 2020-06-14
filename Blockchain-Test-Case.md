@@ -10,20 +10,35 @@
 test case 1 和 2 都应可通过区块链浏览器查询到.
 
 ***
-Test case1/2/3描述测试情况可规约为一个事情，通过以下测试步骤得以验证。
+**Test case1/2/3描述测试情况可规约为一个事情，通过以下测试步骤得以验证。**
+
 该测试用例通过部署合约，调用set接口实现写数据，随后使用不同节点及区块链浏览器查询该写入数据已验证同群组内节点共识情况。
+
 1）首先在控制台B上部署Helloworld合约：
+
 [group:1]> deploy HelloWorld
+
 记录合约地址为：
+
 0x0524429110a47eb2a7ae88fac2fd3a3e18943902
+
 2）控制台B调用合约，实现写入数据：
+
 [group:1]> call HelloWorld 0x0524429110a47eb2a7ae88fac2fd3a3e18943902 set "hello,scnu,this's test case1"
+
 记录记录交易地址：0x0a1ef3f5ca2d0a2e2d4ceea0056b2c0d27c293b2f7c3a3c433b8f544045ee43e
+
 _插图_
+
 3）在控制台A/B和区块浏览器分别查询该交易，已验证其同群组节点同步性：
+
 [group:1]>getTransactionByHash  0x0a1ef3f5ca2d0a2e2d4ceea0056b2c0d27c293b2f7c3a3c433b8f544045ee43e
+
 _插图_
+
 由上图所见，两控制台及区块浏览器均能查询得到该合约，且内容一致，区块链同群组同步正常。
+
+***
 
 **Test case 4: 用户上传界面功能测试**
 用户可从当前的区块链浏览器的上传按钮成功上传数据.
