@@ -28,6 +28,7 @@ test case 1 和 2 都应可通过区块链浏览器查询到.
 
 记录记录交易地址：0x0a1ef3f5ca2d0a2e2d4ceea0056b2c0d27c293b2f7c3a3c433b8f544045ee43e
 
+![picture1](https://github.com/scnu-dil/GeneralBlockchainFramework/blob/master/picture/1.png)
 _插图_
 
 
@@ -36,7 +37,11 @@ _插图_
 [group:1]>getTransactionByHash  0x0a1ef3f5ca2d0a2e2d4ceea0056b2c0d27c293b2f7c3a3c433b8f544045ee43e
 
 _插图_
+![picture2](https://github.com/scnu-dil/GeneralBlockchainFramework/blob/master/picture/2.png)
 
+![picture3](https://github.com/scnu-dil/GeneralBlockchainFramework/blob/master/picture/3.png)
+
+![picture4](https://github.com/scnu-dil/GeneralBlockchainFramework/blob/master/picture/4.png)
 由上图所见，两控制台及区块浏览器均能查询得到该合约，且内容一致，区块链同群组同步正常。
 
 ***
