@@ -52,19 +52,23 @@ test case 1 和 2 都应可通过区块链浏览器查询到.
 
 1）postman输入测试接口地址，method=post方式。点击Body，选择from-data，填写KEY值和VALUE值，点击Send发送http请求。
 
-_插图5_
+![picture5](https://github.com/scnu-dil/GeneralBlockchainFramework/blob/master/picture/5.png)
+
 
 可通过下方Body查看返回值json串。
 
-_插图6_
+![picture6](https://github.com/scnu-dil/GeneralBlockchainFramework/blob/master/picture/6.png)
+
 
 2）通过返回值的文件url查看文件。
 
-_插图7_
+![picture7](https://github.com/scnu-dil/GeneralBlockchainFramework/blob/master/picture/7.png)
+
 
 3）通过区块浏览器查看交易详情。
 
-_插图8_
+![picture8](https://github.com/scnu-dil/GeneralBlockchainFramework/blob/master/picture/8.png)
+
 
 测试成功！文件成功上传并可成功查看。
 
