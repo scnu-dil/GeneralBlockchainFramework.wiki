@@ -26,7 +26,7 @@ test case 1 和 2 都应可通过区块链浏览器查询到.
 
 [group:1]> call HelloWorld 0x0524429110a47eb2a7ae88fac2fd3a3e18943902 set "hello,scnu,this's test case1"
 
-记录记录交易地址：0x0a1ef3f5ca2d0a2e2d4ceea0056b2c0d27c293b2f7c3a3c433b8f544045ee43e
+**_记录交易地址：0x0a1ef3f5ca2d0a2e2d4ceea0056b2c0d27c293b2f7c3a3c433b8f544045ee43e_**
 
 ![picture1](https://github.com/scnu-dil/GeneralBlockchainFramework/blob/master/picture/1.png)
 
@@ -166,6 +166,11 @@ getSealerList
 ![picture11](https://github.com/scnu-dil/GeneralBlockchainFramework/blob/master/picture/11.png)
 
 如图所示，已经成功扩充节点，并使之成为共识节点。
+
+4）在新节点配置控制台，查看之前链内交易。例如通过该文档的上半部分的斜体加粗的交易hash码，查询交易详情。
+
+![picture12](https://github.com/scnu-dil/GeneralBlockchainFramework/blob/master/picture/12.png)
+
 ***
 
 
