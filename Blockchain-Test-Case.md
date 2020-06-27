@@ -154,17 +154,17 @@ cat ~/tmp_one_click_expand/agencyC/node/node_172.24.234.84_30303/conf/node.nodei
 
 cd ~/generator/tmp_one_click/agencyC/generator-agency/console && bash ./start.sh 1
 
-_插图_
+![picture9](https://github.com/scnu-dil/GeneralBlockchainFramework/blob/master/picture/9.png)
 
 （3）使用addSealer添加新节点为共识节点
 
-_插图_
+![picture10](https://github.com/scnu-dil/GeneralBlockchainFramework/blob/master/picture/10.png)
 
 3）控制台查看共识节点列表
 
 getSealerList
 
-_插图_
+![picture11](https://github.com/scnu-dil/GeneralBlockchainFramework/blob/master/picture/11.png)
 
 
 
