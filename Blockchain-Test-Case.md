@@ -69,7 +69,6 @@ test case 1 和 2 都应可通过区块链浏览器查询到.
 
 ![picture8](https://github.com/scnu-dil/GeneralBlockchainFramework/blob/master/picture/8.png)
 
-
 测试成功！文件成功上传并可成功查看。
 
 ***
@@ -78,6 +77,7 @@ test case 1 和 2 都应可通过区块链浏览器查询到.
 先积攒100条记录,当加入新节点后,显示这100条记录可同步到新节点.
 
 ***
+
 **测试内容说明**：该条测试需要在原区块链基础上进行节点扩充，并查看节点是否同步链内数据信息。
 
 本次扩充节点选择在机构C扩充一个节点。
@@ -105,7 +105,6 @@ cp  ~/generator/tmp_one_click/peers.txt ~/generator/tmp_one_click_expand/
 mkdir ~/gener ator/tmp_one_click_expand/agencyA
 
 cp -r ~/generator/tmp_one_click/agencyA/agency_cert ~/generator/tmp_one_click_expand/agencyA
-
 
 （6）为新节点填写配置文件
 
@@ -166,6 +165,8 @@ getSealerList
 
 ![picture11](https://github.com/scnu-dil/GeneralBlockchainFramework/blob/master/picture/11.png)
 
+如图所示，已经成功扩充节点，并使之成为共识节点。
+***
 
 
 
